@@ -69,7 +69,7 @@ Direct commits to OSP or OOC are detected and opened as PRs back to `Interested-
 | Contributor | Commits |
 |---|---|
 | [@nywilken](https://github.com/nywilken) | 121 |
-| [@Interested-Deving-1896](https://github.com/Interested-Deving-1896) | 53 |
+| [@Interested-Deving-1896](https://github.com/Interested-Deving-1896) | 54 |
 | [@SwampDragons](https://github.com/SwampDragons) | 36 |
 | [@dependabot[bot]](https://github.com/apps/dependabot) | 24 |
 | [@azr](https://github.com/azr) | 20 |
@@ -114,7 +114,7 @@ _No additional resource files found._
 ## Accessibility
 
 <!-- AI:start:accessibility -->
-No  was found when this README was generated. Check the
+No `accessibility-report.json` was found when this README was generated. Check the
 [Actions tab](https://github.com/Interested-Deving-1896/packer-plugin-incus/actions) for repository-specific checks, and document an
 accessibility status only when a report or workflow provides evidence for it.
 
